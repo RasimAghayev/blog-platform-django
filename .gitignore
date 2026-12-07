@@ -1,0 +1,28 @@
+﻿# Dependencies
+node_modules/
+vendor/
+.env
+*.log
+.DS_Store
+
+# Build
+dist/
+build/
+*.pyc
+__pycache__/
+*.class
+target/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+venv/
+.env
+*.pyc
+__pycache__/
+.pytest_cache/
+
