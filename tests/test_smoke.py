@@ -21,7 +21,8 @@ def test_root_urlconf_points_to_project_urls():
 
 
 def test_manage_py_runs_without_settings_env():
-    env = {k: v for k, v in os.environ.items() if k != "DJANGO_SETTINGS_MODULE"}
+    env = dict(os.environ)
+    env.pop("DJANGO_SETTINGS_MODULE", None)
     result = subprocess.run(
         [sys.executable, "manage.py", "check"],
         cwd=PROJECT_ROOT,
